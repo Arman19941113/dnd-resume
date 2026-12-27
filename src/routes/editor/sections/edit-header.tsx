@@ -175,10 +175,12 @@ export function EditHeader() {
             align="end"
           >
             <SelectItem value="en">
-              <span aria-hidden="true">🇺🇸</span>English
+              <span aria-hidden="true">🇺🇸</span>
+              <span translate="no">English</span>
             </SelectItem>
             <SelectItem value="zh">
-              <span aria-hidden="true">🇨🇳</span>中文
+              <span aria-hidden="true">🇨🇳</span>
+              <span translate="no">中文</span>
             </SelectItem>
           </SelectContent>
         </Select>
